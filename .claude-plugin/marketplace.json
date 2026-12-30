@@ -1,0 +1,20 @@
+{
+  "name": "hook3d",
+  "description": "Skills for making short videos with hook3d.",
+  "owner": {
+    "name": "hook3d",
+    "url": "https://hook3d.app"
+  },
+  "plugins": [
+    {
+      "name": "hook3d",
+      "description": "Make short videos with hook3d from the chat: ideas, scripts, the look, edits and the files to post.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "hook3d",
+        "url": "https://hook3d.app"
+      }
+    }
+  ]
+}

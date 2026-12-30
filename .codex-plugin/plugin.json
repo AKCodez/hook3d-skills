@@ -1,0 +1,47 @@
+{
+  "name": "hook3d",
+  "version": "1.0.0",
+  "description": "Make short videos with hook3d from the chat: ideas, scripts, the look, edits and the files to post.",
+  "author": {
+    "name": "hook3d",
+    "url": "https://hook3d.app"
+  },
+  "homepage": "https://hook3d.app/assistants",
+  "repository": "https://github.com/AKCodez/hook3d-skills",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "reels",
+    "shorts",
+    "tiktok",
+    "creators",
+    "scripts",
+    "captions"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "hook3d",
+    "shortDescription": "Make short videos from the chat",
+    "longDescription": "Eight skills and the hook3d connector. Find an idea, get scripts, film on your phone, choose the look, ask for edits, and take away the film, its cover and captions. Making or changing a video needs a hook3d plan.",
+    "developerName": "hook3d",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Make me a video about something that happened this week.",
+      "What should I film?",
+      "Why did this reel work? Then make my version."
+    ],
+    "websiteURL": "https://hook3d.app",
+    "privacyPolicyURL": "https://hook3d.app/privacy",
+    "termsOfServiceURL": "https://hook3d.app/terms",
+    "brandColor": "#111111",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.png",
+    "screenshots": []
+  }
+}

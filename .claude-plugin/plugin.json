@@ -1,0 +1,21 @@
+{
+  "name": "hook3d",
+  "version": "1.0.0",
+  "description": "Make short videos with hook3d from the chat: ideas, scripts, the look, edits and the files to post.",
+  "author": {
+    "name": "hook3d",
+    "url": "https://hook3d.app"
+  },
+  "homepage": "https://hook3d.app/assistants",
+  "repository": "https://github.com/AKCodez/hook3d-skills",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "reels",
+    "shorts",
+    "tiktok",
+    "creators",
+    "scripts",
+    "captions"
+  ]
+}

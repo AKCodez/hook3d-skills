@@ -1,0 +1,20 @@
+{
+  "name": "hook3d",
+  "interface": {
+    "displayName": "hook3d"
+  },
+  "plugins": [
+    {
+      "name": "hook3d",
+      "source": {
+        "source": "url",
+        "url": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

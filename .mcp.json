@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "hook3d": {
+      "type": "http",
+      "url": "https://hook3d.app/mcp",
+      "headers": {
+        "x-hook3d-skills": "own"
+      },
+      "http_headers": {
+        "x-hook3d-skills": "own"
+      }
+    }
+  }
+}
